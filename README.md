@@ -18,4 +18,4 @@ Building data-intensive backends, low-level systems, and the math behind them. C
 | **[Beautify](https://github.com/Beautify-Africa/Beautify-Africa)** | Multi-vendor beauty e-commerce platform (web & mobile) |
 
 ### Elsewhere
-[Portfolio & Writing](https://stephenmutheu.engineer) · [LinkedIn](https://www.linkedin.com/in/stephen-mutheu-572819210) · [Email](mailto:stephen2020mutheu@gmail.com)
+[Portfolio & Writing](https://www.stephenmutheu.engineer/) · [LinkedIn](https://www.linkedin.com/in/stephen-mutheu-572819210) · [Email](mailto:stephen2020mutheu@gmail.com)
