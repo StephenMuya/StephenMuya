@@ -1,16 +1,23 @@
-## Hi there 👋
+```text
+$ whoami
+Stephen Mutheu — Nairobi, Kenya
+Mathematics · Computer Science · Systems
+```
 
-<!--
-**StephenMuya/StephenMuya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building data-intensive backends, low-level systems, and the math behind them. Currently diving deeper into C, High-Performance Computing, and Python internals.
 
-Here are some ideas to get you started:
+### Focus
+- **Systems & HPC** — C, memory behavior, computer architecture
+- **Data & Backends** — Python, PostgreSQL, FastAPI, ETL pipelines
+- **Open Source** — Contributor & forum moderator at [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected Work
+| Project | What it is |
+| :--- | :--- |
+| **[Markit](https://github.com/StephenMuya/Markit)** | Real estate telemetry ETL pipeline (870k+ NYC MapPLUTO records) |
+| **[Darasa](https://github.com/StephenMuya/Darasa)** | RAG intelligence platform for the Kenyan CBC curriculum |
+| **[CloudCutter](https://github.com/StephenMuya/CloudCutter)** | FinOps cost-attribution agent for compute & LLM workloads |
+| **[Beautify](https://github.com/Beautify-Africa/Beautify-Africa)** | Multi-vendor beauty e-commerce platform (web & mobile) |
+
+### Elsewhere
+[Portfolio & Writing](https://stephenmutheu.engineer) · [LinkedIn](https://www.linkedin.com/in/stephen-mutheu-572819210) · [Email](mailto:stephen2020mutheu@gmail.com)
