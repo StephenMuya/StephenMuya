@@ -1,5 +1,4 @@
 ```text
-Stephen Mutheu — Nairobi, Kenya
 Mathematics · Computer Science · Systems
 ```
 
